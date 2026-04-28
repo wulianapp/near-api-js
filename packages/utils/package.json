@@ -15,7 +15,7 @@
   "license": "ISC",
   "dependencies": {
     "@chainless-js/types": "workspace:*",
-    "bs58": "4.0.0",
+    "bs58": "6.0.0",
     "depd": "2.0.0",
     "mustache": "4.0.0"
   },
